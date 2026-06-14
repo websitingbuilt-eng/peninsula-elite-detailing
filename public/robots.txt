@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://calibreautoatelier.com/sitemap.xml
+Sitemap: https://arbeeddigital.com/sitemap.xml
